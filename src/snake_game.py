@@ -76,7 +76,7 @@ def _read_key() -> str | None:
         if not msvcrt.kbhit():
             return None
         key = msvcrt.getch()
-        if key in (b"\\x00", b"\\xe0"):
+        if key in (b"\x00", b"\xe0"):
             key2 = msvcrt.getch()
             return {b"H": "\x1b[A", b"P": "\x1b[B",
                     b"K": "\x1b[D", b"M": "\x1b[C"}.get(key2)
