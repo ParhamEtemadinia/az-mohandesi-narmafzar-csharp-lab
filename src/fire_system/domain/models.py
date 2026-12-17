@@ -1,11 +1,11 @@
 """Domain models for a non-operational educational simulation."""
 
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
-from enum import Enum
+from datetime import UTC, datetime
+from enum import StrEnum
 
 
-class SensorType(str, Enum):
+class SensorType(StrEnum):
     """Logical sensor categories used by sample scenarios."""
 
     SMOKE = "smoke"
@@ -13,7 +13,7 @@ class SensorType(str, Enum):
     TEMPERATURE = "temperature"
 
 
-class SignalLevel(str, Enum):
+class SignalLevel(StrEnum):
     """Qualitative sample signal; not a real-world measurement threshold."""
 
     NORMAL = "normal"
@@ -22,7 +22,7 @@ class SignalLevel(str, Enum):
     UNKNOWN = "unknown"
 
 
-class AssessmentLevel(str, Enum):
+class AssessmentLevel(StrEnum):
     """Outcome labels for the educational simulation."""
 
     NORMAL = "normal"
@@ -56,5 +56,5 @@ class SimulationEvent:
     assessment: Assessment
     reading_count: int
     created_at: str = field(
-        default_factory=lambda: datetime.now(timezone.utc).isoformat()
+        default_factory=lambda: datetime.now(UTC).isoformat()
     )
