@@ -62,9 +62,10 @@ pyproject.toml
 ```
 
 ## ▶️ اجرا
+ابتدا پروژه و ابزارهای توسعه را نصب کنید:
 ```bash
-python main.py
 python -m pip install -e ".[dev]"
+python main.py
 pytest -q
 ruff check .
 ```
@@ -72,6 +73,10 @@ ruff check .
 ## 📌 استاندارد ثبت پیشرفت
 
 تغییرها باید کوچک، معنادار و قابل بازبینی باشند. تاریخچهٔ Git باید روند واقعی انجام کار را نشان دهد؛ تاریخ یا سابقهٔ ساختگی برای شبیه‌سازی تحویل هفتگی ایجاد نمی‌شود.
+
+## 🔗 مخازن مرتبط
+- [درس مهندسی نرم‌افزار — تحلیل و طراحی پروژه](https://github.com/ParhamEtemadinia/mohandesi-narmafzar)
+- [سیستم‌های نهفته و بی‌درنگ — طراحی مفهومی](https://github.com/ParhamEtemadinia/EmbeddedsystemEhteragh)
 
 ## 🔗 منابع
 - [مخزن رسمی درس استاد](https://github.com/rasoulzadeh/selab05q3-course)
