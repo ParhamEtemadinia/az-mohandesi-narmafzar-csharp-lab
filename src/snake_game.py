@@ -136,7 +136,7 @@ def play() -> None:
             if key in DIRECTIONS:
                 game.turn(DIRECTIONS[key])
             game.step()
-            time.sleep(0.14)
+            time.sleep(0.24)
         draw(game)
         print("\nGame over! Final score:", game.score)
     finally:
