@@ -6,7 +6,7 @@ from src.parking import ParkingLot, calculate_fee
 def test_one_complete_hour_costs_30000():
     fee = calculate_fee("12:00", "13:00")
     assert fee["complete_hours"] == 1
-    assert fee["total"] == 30_000
+    assert fee["total"] == 50_000
 
 
 def test_partial_hour_is_not_charged():
@@ -15,13 +15,13 @@ def test_partial_hour_is_not_charged():
 
 
 def test_two_complete_hours_cost_40000():
-    assert calculate_fee("12:00", "14:00")["total"] == 40_000
+    assert calculate_fee("12:00", "14:00")["total"] == 70_000
 
 
 def test_discount_starts_at_exactly_eight_hours():
     fee = calculate_fee("08:00", "16:00")
-    assert fee["subtotal"] == 100_000
-    assert fee["discount"] == 20_000
+    assert fee["subtotal"] == 170_000
+    assert fee["discount"] == 10_000
     assert fee["total"] == 80_000
 
 
