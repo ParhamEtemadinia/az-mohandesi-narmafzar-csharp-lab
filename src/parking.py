@@ -4,8 +4,8 @@ from __future__ import annotations
 from dataclasses import dataclass
 from datetime import datetime, timedelta
 
-ENTRY_FEE = 20_000
-HOURLY_FEE = 10_000
+ENTRY_FEE = 10_000
+HOURLY_FEE = 20_000
 DISCOUNT_THRESHOLD_MINUTES = 8 * 60
 DISCOUNT_RATE = 0.20
 TIME_FORMAT = "%H:%M"
