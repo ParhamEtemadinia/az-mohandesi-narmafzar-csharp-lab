@@ -1,11 +1,13 @@
+<div dir="rtl" align="right">
+
 <div align="center">
 
-# 🧪 Software Engineering Lab
+<h1 dir="ltr" align="left">🧪 Software Engineering Lab</h1>
 
 ### آزمایشگاه مهندسی نرم‌افزار
 
 **پروژهٔ محوری: سیستم کشف و اطفای حریق هوشمند**  
-Smart Fire Detection & Suppression System
+<div dir="ltr" align="left">Smart Fire Detection & Suppression System</div>
 
 پرهام اعتمادی‌نیا · مستندات و پیاده‌سازی آموزشی درس
 
@@ -17,13 +19,17 @@ Smart Fire Detection & Suppression System
 
 ## 👨‍🎓 اطلاعات درس
 
-| مشخصات | اطلاعات |
-|---|---|
-| **عنوان فارسی درس** | آزمایشگاه مهندسی نرم‌افزار |
-| **عنوان انگلیسی درس** | Software Engineering Lab |
-| **موضوع پروژه** | سیستم کشف و اطفای حریق هوشمند |
-| **استاد** | رسول‌زاده |
-| **دانشجو** | پرهام اعتمادی‌نیا |
+<div align="center">
+<table dir="rtl" align="center">
+<thead><tr><th dir="rtl" align="right">مشخصات</th><th dir="rtl" align="right">اطلاعات</th></tr></thead>
+<tbody>
+<tr><td dir="rtl" align="right">**عنوان فارسی درس**</td><td dir="rtl" align="right">آزمایشگاه مهندسی نرم‌افزار</td></tr>
+<tr><td dir="rtl" align="right">**عنوان انگلیسی درس**</td><td dir="ltr" align="left">Software Engineering Lab</td></tr>
+<tr><td dir="rtl" align="right">**موضوع پروژه**</td><td dir="rtl" align="right">سیستم کشف و اطفای حریق هوشمند</td></tr>
+<tr><td dir="rtl" align="right">**استاد**</td><td dir="rtl" align="right">رسول‌زاده</td></tr>
+<tr><td dir="rtl" align="right">**دانشجو**</td><td dir="rtl" align="right">پرهام اعتمادی‌نیا</td></tr>
+</tbody></table>
+</div>
 
 ## 🎯 هدف مخزن
 
@@ -48,18 +54,22 @@ Smart Fire Detection & Suppression System
 
 ## 📚 سرفصل جلسات
 
-| جلسه | موضوع رسمی | خروجی این مخزن |
-|:---:|---|---|
-| ۰۱ | بوت‌کمپ زبان و Git محلی | آشنایی با اجرای Python، ساختار پروژه و Git |
-| ۰۲ | OOP، Enum، Interface، Branch و Push | مدل دامنه و قراردادهای انتزاعی Python |
-| ۰۳ | نیازمندی، User Story و Backlog | نیازمندی‌ها و سناریوهای قابل پیگیری |
-| ۰۴ | Use Case و Sequence Diagram | نمودارهای UML پروژه |
-| ۰۵ | معماری و تفکیک لایه‌ها | ساختار domain/application/infrastructure/presentation |
-| ۰۶ | Clean Code، SOLID و Design Patterns | بازبینی طراحی و جداسازی مسئولیت‌ها |
-| ۰۷ | Static Analysis و Code Review | Ruff و چک‌لیست بازبینی |
-| ۰۸ | Unit Testing و TDD | تست‌های خودکار با pytest |
-| ۰۹ | ذخیره‌سازی، Logging و CI/CD | ذخیرهٔ JSON، گزارش رویداد و GitHub Actions |
-| ۱۰ | مستندسازی و دفاع | README، راهنمای اجرا و سناریوی ارائه |
+<div align="center">
+<table dir="rtl" align="center">
+<thead><tr><th dir="rtl" align="right">جلسه</th><th dir="rtl" align="right">موضوع رسمی</th><th dir="rtl" align="right">خروجی این مخزن</th></tr></thead>
+<tbody>
+<tr><td dir="rtl" align="right">۰۱</td><td dir="rtl" align="right">بوت‌کمپ زبان و Git محلی</td><td dir="rtl" align="right">آشنایی با اجرای Python، ساختار پروژه و Git</td></tr>
+<tr><td dir="rtl" align="right">۰۲</td><td dir="rtl" align="right">OOP، Enum، Interface، Branch و Push</td><td dir="rtl" align="right">مدل دامنه و قراردادهای انتزاعی Python</td></tr>
+<tr><td dir="rtl" align="right">۰۳</td><td dir="rtl" align="right">نیازمندی، User Story و Backlog</td><td dir="rtl" align="right">نیازمندی‌ها و سناریوهای قابل پیگیری</td></tr>
+<tr><td dir="rtl" align="right">۰۴</td><td dir="rtl" align="right">Use Case و Sequence Diagram</td><td dir="rtl" align="right">نمودارهای UML پروژه</td></tr>
+<tr><td dir="rtl" align="right">۰۵</td><td dir="rtl" align="right">معماری و تفکیک لایه‌ها</td><td dir="rtl" align="right">ساختار domain/application/infrastructure/presentation</td></tr>
+<tr><td dir="rtl" align="right">۰۶</td><td dir="rtl" align="right">Clean Code، SOLID و Design Patterns</td><td dir="rtl" align="right">بازبینی طراحی و جداسازی مسئولیت‌ها</td></tr>
+<tr><td dir="rtl" align="right">۰۷</td><td dir="rtl" align="right">Static Analysis و Code Review</td><td dir="rtl" align="right">Ruff و چک‌لیست بازبینی</td></tr>
+<tr><td dir="rtl" align="right">۰۸</td><td dir="rtl" align="right">Unit Testing و TDD</td><td dir="rtl" align="right">تست‌های خودکار با pytest</td></tr>
+<tr><td dir="rtl" align="right">۰۹</td><td dir="rtl" align="right">ذخیره‌سازی، Logging و CI/CD</td><td dir="rtl" align="right">ذخیرهٔ JSON، گزارش رویداد و GitHub Actions</td></tr>
+<tr><td dir="rtl" align="right">۱۰</td><td dir="rtl" align="right">مستندسازی و دفاع</td><td dir="rtl" align="right">README، راهنمای اجرا و سناریوی ارائه</td></tr>
+</tbody></table>
+</div>
 
 جزئیات هر جلسه در [docs/sessions](docs/sessions/) قرار دارد.
 
@@ -73,22 +83,22 @@ Smart Fire Detection & Suppression System
 
 ## 🗂️ ساختار مخزن
 ```text
-.github/workflows/python-ci.yml
-docs/sessions/
-docs/architecture.md
-src/fire_system/{domain,application,infrastructure,presentation}/
-tests/
-main.py
-pyproject.toml
+<div dir="ltr" align="left">.github/workflows/python-ci.yml</div>
+<div dir="ltr" align="left">docs/sessions/</div>
+<div dir="ltr" align="left">docs/architecture.md</div>
+<div dir="ltr" align="left">src/fire_system/{domain,application,infrastructure,presentation}/</div>
+<div dir="ltr" align="left">tests/</div>
+<div dir="ltr" align="left">main.py</div>
+<div dir="ltr" align="left">pyproject.toml</div>
 ```
 
 ## ▶️ اجرا
 ابتدا پروژه و ابزارهای توسعه را نصب کنید:
 ```bash
-python -m pip install -e ".[dev]"
-python main.py
-pytest -q
-ruff check .
+<div dir="ltr" align="left">python -m pip install -e ".[dev]"</div>
+<div dir="ltr" align="left">python main.py</div>
+<div dir="ltr" align="left">pytest -q</div>
+<div dir="ltr" align="left">ruff check .</div>
 ```
 
 ## 📌 استاندارد ثبت پیشرفت
@@ -104,3 +114,5 @@ ruff check .
 - [نقشهٔ جلسات](docs/course-roadmap.md)
 - [دفتر تکالیف](docs/class-exercises.md)
 - [معماری پروژه](docs/architecture.md)
+
+</div>
