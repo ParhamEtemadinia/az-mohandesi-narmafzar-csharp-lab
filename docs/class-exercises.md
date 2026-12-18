@@ -15,6 +15,7 @@
 | ۹ | JSON، logging و CI | `src/fire_system/infrastructure/` و `.github/workflows/` | آماده |
 | ۱۰ | مستندسازی و دفاع | `README.md` و `docs/` | آماده |
 | — | [پروژه مار](project-mar.md) | `src/snake_game.py` | آماده |
+| — | [پروژه پارکینگ](project-parking.md) | `src/parking.py` | آماده |
 
 ## اجرای پروژه
 
