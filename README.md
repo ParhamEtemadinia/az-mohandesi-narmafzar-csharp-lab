@@ -23,11 +23,11 @@
 <table dir="rtl" align="center">
 <thead><tr><th dir="rtl" align="right">مشخصات</th><th dir="rtl" align="right">اطلاعات</th></tr></thead>
 <tbody>
-<tr><td dir="rtl" align="right">**عنوان فارسی درس**</td><td dir="rtl" align="right">آزمایشگاه مهندسی نرم‌افزار</td></tr>
-<tr><td dir="rtl" align="right">**عنوان انگلیسی درس**</td><td dir="ltr" align="left">Software Engineering Lab</td></tr>
-<tr><td dir="rtl" align="right">**موضوع پروژه**</td><td dir="rtl" align="right">سیستم کشف و اطفای حریق هوشمند</td></tr>
-<tr><td dir="rtl" align="right">**استاد**</td><td dir="rtl" align="right">رسول‌زاده</td></tr>
-<tr><td dir="rtl" align="right">**دانشجو**</td><td dir="rtl" align="right">پرهام اعتمادی‌نیا</td></tr>
+<tr><td dir="rtl" align="right"><strong>عنوان فارسی درس</strong></td><td dir="rtl" align="right">آزمایشگاه مهندسی نرم‌افزار</td></tr>
+<tr><td dir="rtl" align="right"><strong>عنوان انگلیسی درس</strong></td><td dir="ltr" align="left">Software Engineering Lab</td></tr>
+<tr><td dir="rtl" align="right"><strong>موضوع پروژه</strong></td><td dir="rtl" align="right">سیستم کشف و اطفای حریق هوشمند</td></tr>
+<tr><td dir="rtl" align="right"><strong>استاد</strong></td><td dir="rtl" align="right">رسول‌زاده</td></tr>
+<tr><td dir="rtl" align="right"><strong>دانشجو</strong></td><td dir="rtl" align="right">پرهام اعتمادی‌نیا</td></tr>
 </tbody></table>
 </div>
 
