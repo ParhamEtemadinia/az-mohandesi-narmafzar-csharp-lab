@@ -101,6 +101,30 @@
 <div dir="ltr" align="left">ruff check .</div>
 ```
 
+## 🧪 تمرین‌های ترمینالی
+
+تمرین‌های برنامه‌نویسی مطابق برگهٔ تمرین استاد با Python و در محیط ترمینال پیاده‌سازی شده‌اند. بازی مار و پارکینگ نیز در همین مخزن موجودند.
+
+| تمرین | فایل اجرا | راهنما |
+|---|---|---|
+| ۱. پردازش آرایه | `src/array_processing.py` | [توضیحات](docs/project-array-processing.md) |
+| ۲. نمایش بسته‌های شبکه | `src/network_packets.py` | [توضیحات و پیش‌نیاز Scapy](docs/project-network-packets.md) |
+| ۳. بازی مار | `src/snake_game.py` | [توضیحات](docs/project-mar.md) |
+| ۴. بررسی رمز عبور | `src/password_checker.py` | [توضیحات](docs/project-password-checker.md) |
+| ۵. بازی حدس اعداد | `src/number_guessing.py` | [توضیحات](docs/project-number-guessing.md) |
+| ۶. پارکینگ | `src/parking.py` | [توضیحات](docs/project-parking.md) |
+
+اجرای نمونه‌ها از ریشهٔ مخزن:
+
+```bash
+python src/array_processing.py
+python src/network_packets.py
+python src/password_checker.py
+python src/number_guessing.py
+```
+
+برای اجرای تست‌ها: `pytest -q`. تمرین شبکه برای Capture به Scapy و مجوزهای لازم سیستم‌عامل نیاز دارد.
+
 ## 📌 استاندارد ثبت پیشرفت
 
 تغییرها باید کوچک، معنادار و قابل بازبینی باشند. تاریخچهٔ Git باید روند واقعی انجام کار را نشان دهد؛ تاریخ یا سابقهٔ ساختگی برای شبیه‌سازی تحویل هفتگی ایجاد نمی‌شود.
