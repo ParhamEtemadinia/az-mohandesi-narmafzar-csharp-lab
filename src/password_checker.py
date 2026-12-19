@@ -1,4 +1,4 @@
-"""Check password requirements and generate a compliant random password ."""
+"""Check password requirements and generate a compliant random password."""
 from __future__ import annotations
 
 import secrets
@@ -9,45 +9,45 @@ MINIMUM_LENGTH = 8
 
 
 def missing_requirements(password: str) -> list[str]:
-    """Return a list of password rules that are not satisfied ."""
+    """Return a list of password rules that are not satisfied."""
     missing = []
-    if not any(char .islower() for char in password):
-        missing .append("Hadaghal yek harf-e koochak-e englisi")
-    if not any(char .isupper() for char in password):
-        missing .append("Hadaghal yek harf-e bozorg-e englisi")
-    if not any(char .isdigit() for char in password):
-        missing .append("Hadaghal yek adad")
+    if not any(char.islower() for char in password):
+        missing.append("Hadaghal yek harf-e koochak-e englisi")
+    if not any(char.isupper() for char in password):
+        missing.append("Hadaghal yek harf-e bozorg-e englisi")
+    if not any(char.isdigit() for char in password):
+        missing.append("Hadaghal yek adad")
     if not any(char in SPECIAL_CHARACTERS for char in password):
-        missing .append(f"Hadaghal yek karakter-e vizhe ({SPECIAL_CHARACTERS})")
+        missing.append(f"Hadaghal yek karakter-e vizhe ({SPECIAL_CHARACTERS})")
     if len(password) < MINIMUM_LENGTH:
-        missing .append(f"Hadaghal {MINIMUM_LENGTH} karakter")
+        missing.append(f"Hadaghal {MINIMUM_LENGTH} karakter")
     return missing
 
 
 def generate_password(length: int = 12) -> str:
-    """Generate a password containing every required character category ."""
+    """Generate a password containing every required character category."""
     if length < MINIMUM_LENGTH:
-        raise ValueError(f"Tool-e ramz bayad hadaghal {MINIMUM_LENGTH} .")
+        raise ValueError(f"Tool-e ramz bayad hadaghal {MINIMUM_LENGTH}.")
 
     required = [
-        secrets .choice(string .ascii_lowercase),
-        secrets .choice(string .ascii_uppercase),
-        secrets .choice(string .digits),
-        secrets .choice(SPECIAL_CHARACTERS),
+        secrets.choice(string.ascii_lowercase),
+        secrets.choice(string.ascii_uppercase),
+        secrets.choice(string.digits),
+        secrets.choice(SPECIAL_CHARACTERS),
     ]
-    alphabet = string .ascii_letters + string .digits + SPECIAL_CHARACTERS
+    alphabet = string.ascii_letters + string.digits + SPECIAL_CHARACTERS
     password_chars = required + [
-        secrets .choice(alphabet) for _ in range(length - len(required))
+        secrets.choice(alphabet) for _ in range(length - len(required))
     ]
 
-    # Fisher-Yates shuffle using the cryptographically secure secrets module .
+    # Fisher-Yates shuffle using the cryptographically secure secrets module.
     for index in range(len(password_chars) - 1, 0, -1):
-        swap_index = secrets .randbelow(index + 1)
+        swap_index = secrets.randbelow(index + 1)
         password_chars[index], password_chars[swap_index] = (
             password_chars[swap_index],
             password_chars[index],
         )
-    return "" .join(password_chars)
+    return "".join(password_chars)
 
 
 def run() -> None:
@@ -56,7 +56,7 @@ def run() -> None:
 
     if not missing:
         print("Ghovat-e ramz: GHAVI")
-        print("All required conditions are satisfied .")
+        print("Tamam-e shart-haye mored-e niaz raayat shode-and.")
         return
 
     print("Ghovat-e ramz: ZAIF")
@@ -65,7 +65,7 @@ def run() -> None:
         print(f"- {requirement}")
 
     print(f"\nRamz-e ghavi-ye pishnahadi: {generate_password()}")
-    print("Store passwords securely and do not reuse them across accounts .")
+    print("Ramz-haye oboor ra be shekl-e amn negahdari konid va dar hesab-haye mokhtalef az yek ramz estefade nakonid.")
 
 
 if __name__ == "__main__":
