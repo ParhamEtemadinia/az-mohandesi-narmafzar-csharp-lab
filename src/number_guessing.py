@@ -4,66 +4,66 @@ from __future__ import annotations
 import random
 
 DIFFICULTIES = {
-    "1": ("Easy", 20, 7),
-    "2": ("Medium", 50, 6),
-    "3": ("Hard", 100, 5),
+    "1": ("Asan", 20, 7),
+    "2": ("Motavaset", 50, 6),
+    "3": ("Sakht", 100, 5),
 }
 
 
 def play_round(level: str, rng: random.Random | None = None) -> bool:
     """Play one round. Return True if the player guesses correctly."""
     if level not in DIFFICULTIES:
-        raise ValueError("Choose difficulty 1, 2, or 3.")
+        raise ValueError("Daraje-ye sakhti 1, 2 ya 3 ra entekhab konid.")
 
     generator = rng or random.Random()
     name, upper_bound, attempts = DIFFICULTIES[level]
     secret_number = generator.randint(1, upper_bound)
-    print(f"\n{name}: Guess a number between 1 and {upper_bound}.")
+    print(f"\n{name}: Yek adad bein-e 1 va {upper_bound}.")
     remaining = attempts
 
     while remaining > 0:
         try:
-            guess = int(input(f"Your guess ({remaining} attempts left): ").strip())
+            guess = int(input(f"Hadse shoma ({remaining} forsat baghi mande): ").strip())
         except ValueError:
-            print("Please enter a valid whole number.")
+            print("Lotfan yek adad-e sahih vared konid.")
             continue
 
         if not 1 <= guess <= upper_bound:
-            print(f"Enter a number between 1 and {upper_bound}.")
+            print(f"Yek adad bein-e 1 va {upper_bound}.")
             continue
 
         if guess == secret_number:
-            print("Correct! You win.")
+            print("Dorost ast! Shoma bordid.")
             return True
 
         remaining -= 1
         if guess < secret_number:
-            print("Too low.")
+            print("Adad-e entekhabi kheyli koochak ast.")
         else:
-            print("Too high.")
+            print("Adad-e entekhabi kheyli bozorg ast.")
         if remaining:
-            print(f"Attempts remaining: {remaining}")
+            print(f"Forsat-haye baghi mande: {remaining}")
 
-    print(f"No attempts left. The correct number was {secret_number}.")
+    print(f"Forsati baghi namande. Adad-e dorost {secret_number}.")
     return False
 
 
 def run() -> None:
-    print("=== Number Guessing Game ===")
+    print("=== Bazi-ye Hadس-e Adad ===")
     while True:
-        print("\n1) Easy   (1-20, 7 attempts)")
-        print("2) Medium (1-50, 6 attempts)")
-        print("3) Hard   (1-100, 5 attempts)")
-        level = input("Select difficulty: ").strip()
+        print("\n1) Asan   (1-20, 7 attempts)")
+        print("2) Motavaset (1-50, 6 attempts)")
+        print("3) Sakht   (1-100, 5 attempts)")
+        level = input("Daraje-ye sakhti ra entekhab konid: ").strip()
 
         if level not in DIFFICULTIES:
-            print("Invalid difficulty. Please choose 1, 2, or 3.")
+            print("Daraje-ye sakhti namotabar ast. Lotfan 1, 2 ya 3 ra entekhab konid.")
             continue
 
         play_round(level)
-        again = input("\nPlay again? (y/n): ").strip().lower()
+        again = input("\nDobare bazi mikonid? (y/n): ").strip().lower()
         if again not in {"y", "yes"}:
-            print("Thanks for playing!")
+            print("Mamnoon ke bazi kardid!")
             break
 
 
