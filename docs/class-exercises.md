@@ -11,7 +11,7 @@
 | ۳ | بازی مار | `src/snake_game.py` | [راهنما](project-mar.md) | آماده |
 | ۴ | بررسی و تولید رمز عبور | `src/password_checker.py` | [راهنما](project-password-checker.md) | آماده |
 | ۵ | بازی حدس اعداد | `src/number_guessing.py` | [راهنما](project-number-guessing.md) | آماده |
-| ۶ | مدیریت پارکینگ | `src/parking.py` | [راهنما](project-parking.md) | پیاده‌سازی قبلی؛ نیازمند تطبیق با تعرفهٔ نسخهٔ جدید تمرین |
+| ۶ | مدیریت پارکینگ | `src/parking.py` | [راهنما](project-parking.md) | اصلاح‌شده مطابق تعرفه و ورودی پلاک/تاریخ‌وساعت |
 
 ## تمرین‌های دیگر درس
 
