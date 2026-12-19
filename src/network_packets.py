@@ -11,7 +11,7 @@ def list_interfaces() -> list[tuple[str, str, str]]:
         from scapy.all import get_if_addr, get_if_hwaddr, get_if_list
     except ImportError as exc:
         raise RuntimeError(
-            "Scapy is not installed. Run: python -m pip install -e '.[network]'"
+            "Scapy nasb nashode ast. Ejra konid: python -m pip install -e '.[network]'"
         ) from exc
 
     interfaces = []
@@ -20,7 +20,7 @@ def list_interfaces() -> list[tuple[str, str, str]]:
             ip_address = get_if_addr(name)
             mac_address = get_if_hwaddr(name)
         except OSError:
-            ip_address, mac_address = "Unavailable", "Unavailable"
+            ip_address, mac_address = "Dar dastres nist", "Dar dastres nist"
         interfaces.append((name, ip_address, mac_address))
     return interfaces
 
@@ -37,7 +37,7 @@ def describe_packet(packet) -> str:
         source = packet[IPv6].src
         destination = packet[IPv6].dst
     else:
-        source = destination = "Non-IP"
+        source = destination = "Gheyr-e IP"
 
     if TCP in packet:
         protocol = "TCP"
@@ -57,8 +57,8 @@ def describe_packet(packet) -> str:
         if source_port is not None else "N/A"
     )
     return (
-        f"Source: {source} | Destination: {destination} | "
-        f"Protocol: {protocol} | Ports: {ports} | Size: {len(packet)} bytes"
+        f"Mabda: {source} | Maghsad: {destination} | "
+        f"Protocol: {protocol} | Port-ha: {ports} | Size: {len(packet)} byte"
     )
 
 
@@ -67,10 +67,10 @@ def capture_packets(interface: str, packet_count: int = 100) -> None:
     from scapy.all import sniff
 
     print(
-        f"\nCapturing {packet_count} packets on {interface}. "
+        f"\nDar hale zakhire-ye etela'at-e {packet_count} packet rooye {interface}. "
         "Only header metadata will be displayed."
     )
-    print("Press Ctrl+C to stop early. Use only an interface you are authorized to inspect.\n")
+    print("Baraye motavaqef kardan Ctrl+C ra bezanid. Faghat az interface-i estefade konid ke ejaze-ye barrasi-ye an ra darid.\n")
     sniff(
         iface=interface,
         count=packet_count,
@@ -82,30 +82,30 @@ def capture_packets(interface: str, packet_count: int = 100) -> None:
 def run() -> None:
     interfaces = list_interfaces()
     if not interfaces:
-        print("No network interfaces were found.")
+        print("Hich interface-ye shabake-i peyda nashod.")
         return
 
-    print("=== Available Network Interfaces ===")
+    print("=== Interface-haye Mojood-e Shabake ===")
     for index, (name, ip_address, mac_address) in enumerate(interfaces, start=1):
         print(f"{index}) {name} | IPv4: {ip_address} | MAC: {mac_address}")
 
     try:
-        choice = int(input("\nSelect an interface number: ").strip())
+        choice = int(input("\nShomare-ye interface ra entekhab konid: ").strip())
         if not 1 <= choice <= len(interfaces):
             raise ValueError
     except ValueError:
-        print("Invalid interface selection.")
+        print("Entekhab-e interface namotabar ast.")
         return
 
     selected = interfaces[choice - 1][0]
     try:
         capture_packets(selected, 100)
     except PermissionError:
-        print("Permission denied. Run the terminal with the required capture privileges.")
+        print("Dastresi rad shod. Terminal ra ba mojavez-haye lazem ejra konid.")
     except KeyboardInterrupt:
-        print("\nCapture stopped by user.")
+        print("\nZakhire ba darkhast-e karbar motavaqef shod.")
     except OSError as error:
-        print(f"Capture failed: {error}")
+        print(f"Zakhire namovafagh bood: {error}")
 
 
 if __name__ == "__main__":
