@@ -161,7 +161,7 @@ def run() -> None:
             print("Barname baste shod.")
             break
         else:
-            print(" gozine-ye namotabar. Lotfan dobare talash konid.")
+            print("Gozine-ye namotabar. Lotfan dobare talash konid.")
 
 
 if __name__ == "__main__":
