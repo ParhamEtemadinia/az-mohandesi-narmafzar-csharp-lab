@@ -27,7 +27,7 @@ class SnakeGame:
 
     def __post_init__(self) -> None:
         if self.width < 8 or self.height < 8:
-            raise ValueError("Board dimensions must be at least 8x8.")
+            raise ValueError("Andaze-ye safhe bayad hadaghal 8x8 bashad.")
         if not self.snake:
             self.snake = [(self.width // 2, self.height // 2),
                           (self.width // 2 - 1, self.height // 2),
@@ -116,12 +116,12 @@ def draw(game: SnakeGame) -> None:
     if fx >= 0:
         board[fy][fx] = "*"
     print("\033[H\033[J", end="")
-    print("  S N A K E  |  WASD / Arrow keys: move  |  Q: quit")
+    print("  M A R  |  WASD / Kelid-haye Jahat: harekat  |  Q: khorooj")
     print("+" + "--" * game.width + "+")
     for row in board:
         print("|" + "".join(f" {cell}" for cell in row) + " |")
     print("+" + "--" * game.width + "+")
-    print(f"Score: {game.score}")
+    print(f"Emtiaz: {game.score}")
 
 
 def play() -> None:
@@ -138,7 +138,7 @@ def play() -> None:
             game.step()
             time.sleep(0.24)
         draw(game)
-        print("\nGame over! Final score:", game.score)
+        print("\nBazi tamoom shod! Emtiyaz-e nahayi:", game.score)
     finally:
         print("\033[?25h", end="")
 
@@ -147,4 +147,4 @@ if __name__ == "__main__":
     try:
         play()
     except (KeyboardInterrupt, EOFError):
-        print("\nGame closed.")
+        print("\nBazi baste shod.")
