@@ -2,13 +2,13 @@
 
 <div align="center">
 
-<h1 dir="ltr" align="left">🧪 Software Engineering Lab</h1>
+<h1 dir="ltr" align="center">🧪 Software Engineering Lab</h1>
 
 ### آزمایشگاه مهندسی نرم‌افزار
 
 **پروژهٔ محوری: سیستم کشف و اطفای حریق هوشمند**
 
-<div dir="ltr" align="left">Smart Fire Detection & Suppression System</div>
+<div dir="ltr" align="center">Smart Fire Detection & Suppression System</div>
 
 پرهام اعتمادی‌نیا · مستندات و پیاده‌سازی آموزشی درس
 
