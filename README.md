@@ -29,7 +29,7 @@
   </thead>
   <tbody>
     <tr><td align="right"><strong>عنوان فارسی درس</strong></td><td align="right">آزمایشگاه مهندسی نرم‌افزار</td></tr>
-    <tr><td align="right"><strong>عنوان انگلیسی درس</strong></td><td align="left" dir="ltr">Software Engineering Lab</td></tr>
+    <tr><td align="right"><strong>عنوان انگلیسی درس</strong></td><td align="center" dir="ltr">Software Engineering Lab</td></tr>
     <tr><td align="right"><strong>موضوع پروژه</strong></td><td align="right">سیستم کشف و اطفای حریق هوشمند</td></tr>
     <tr><td align="right"><strong>استاد</strong></td><td align="right">رسول‌زاده</td></tr>
     <tr><td align="right"><strong>دانشجو</strong></td><td align="right">پرهام اعتمادی‌نیا</td></tr>
