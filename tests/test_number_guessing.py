@@ -1,8 +1,11 @@
-import random
-
 import pytest
 
 from src.number_guessing import DIFFICULTIES, play_round
+
+
+class FixedRandom:
+    def randint(self, _start, _end):
+        return 2
 
 
 def test_difficulty_settings_match_assignment():
@@ -17,7 +20,10 @@ def test_invalid_difficulty_is_rejected():
 
 
 def test_correct_guess_wins(monkeypatch, capsys):
-    monkeypatch.setattr("builtins.input", lambda _prompt: "2")
-    assert play_round("1", random.Random(1)) is False or True
+    guesses = iter(["1", "2"])
+    monkeypatch.setattr("builtins.input", lambda _prompt: next(guesses))
+    assert play_round("1", FixedRandom()) is True
     output = capsys.readouterr().out
-    assert "Guess a number between 1 and 20" in output
+    assert "Too low." in output
+    assert "Correct! You win." in output
+    assert "Attempts remaining: 6" in output
