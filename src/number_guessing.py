@@ -51,9 +51,9 @@ def play_round(level: str, rng: random.Random | None = None) -> bool:
 def run() -> None:
     print("=== Bazi-ye Hadس-e Adad ===")
     while True:
-        print("\n1) Asan   (1-20, 7 attempts)")
-        print("2) Motavaset (1-50, 6 attempts)")
-        print("3) Sakht   (1-100, 5 attempts)")
+        print("\n1) Asan   (1-20, 7 forsat)")
+        print("2) Motavaset (1-50, 6 forsat)")
+        print("3) Sakht   (1-100, 5 forsat)")
         level = input("Daraje-ye sakhti ra entekhab konid: ").strip()
 
         if level not in DIFFICULTIES:
