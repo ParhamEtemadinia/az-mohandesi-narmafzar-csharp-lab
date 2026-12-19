@@ -1,22 +1,28 @@
-# Exercise 1 — Random Array and Moving Averages
+# تمرین ۱ — پردازش آرایه و میانگین متحرک
 
-## Goal
-Create an array of 100 random integers. Build a second array containing the average of every overlapping group of three consecutive values.
+## هدف تمرین
 
-For 100 input values, the output array contains 98 averages:
-- Input indexes 0–2 produce output 0.
-- Input indexes 1–3 produce output 1.
-- The process continues until the final three values.
+یک آرایه شامل ۱۰۰ عدد صحیح تصادفی ایجاد کنید. سپس آرایهٔ دومی بسازید که میانگین هر سه مقدار متوالی و هم‌پوشان آرایهٔ اصلی را نگهداری کند.
 
-## Run
-From the repository root:
+برای ۱۰۰ مقدار ورودی، آرایهٔ خروجی شامل ۹۸ میانگین خواهد بود:
+
+- اندیس‌های ۰ تا ۲ آرایهٔ ورودی، مقدار خروجی با اندیس ۰ را می‌سازند.
+- اندیس‌های ۱ تا ۳، مقدار خروجی با اندیس ۱ را می‌سازند.
+- این روند تا سه مقدار پایانی آرایه ادامه پیدا می‌کند.
+
+## اجرا
+
+دستور زیر را از ریشهٔ مخزن اجرا کنید:
 
 ```bash
 python src/array_processing.py
 ```
 
-## Implementation
-- `src/array_processing.py`: random array generation and moving-average calculation.
-- `tests/test_array_processing.py`: deterministic unit tests.
+## فایل‌های مرتبط
 
-The random values are between 1 and 100. Averages are displayed with two decimal places.
+- `src/array_processing.py`: تولید آرایهٔ تصادفی و محاسبهٔ میانگین متحرک.
+- `tests/test_array_processing.py`: آزمون‌های واحد قطعی برای بررسی منطق محاسبه.
+
+## نکات پیاده‌سازی
+
+مقادیر تصادفی در بازهٔ ۱ تا ۱۰۰ تولید می‌شوند. میانگین‌ها با دو رقم اعشار نمایش داده می‌شوند.
