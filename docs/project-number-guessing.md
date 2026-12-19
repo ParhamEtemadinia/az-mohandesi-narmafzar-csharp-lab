@@ -1,24 +1,28 @@
-# Exercise 5 — Number Guessing Game
+# تمرین ۵ — بازی حدس اعداد
 
-## Goal
-The computer selects a random number. The player chooses a difficulty, enters guesses, and receives higher/lower hints.
+## هدف تمرین
 
-## Difficulty levels
-| Level | Range | Attempts |
+رایانه یک عدد تصادفی انتخاب می‌کند. بازیکن درجهٔ سختی را انتخاب می‌کند، حدس خود را وارد می‌کند و راهنمایی‌هایی دربارهٔ بزرگ‌تر یا کوچک‌تر بودن عدد هدف دریافت می‌کند.
+
+## سطوح دشواری
+
+| سطح | بازهٔ عددی | تعداد فرصت |
 |---|---:|---:|
-| Easy | 1–20 | 7 |
-| Medium | 1–50 | 6 |
-| Hard | 1–100 | 5 |
+| آسان (Easy) | ۱ تا ۲۰ | ۷ |
+| متوسط (Medium) | ۱ تا ۵۰ | ۶ |
+| سخت (Hard) | ۱ تا ۱۰۰ | ۵ |
 
-Invalid text and out-of-range guesses do not consume an attempt. A valid incorrect guess reduces the remaining attempts by one.
+ورودی متنی نامعتبر و عدد خارج از بازه، از فرصت‌های بازیکن کم نمی‌کند. هر حدس معتبر اما اشتباه، یک فرصت را کاهش می‌دهد.
 
-## Run
-From the repository root:
+## اجرا
+
+دستور زیر را از ریشهٔ مخزن اجرا کنید:
 
 ```bash
 python src/number_guessing.py
 ```
 
-## Files
-- `src/number_guessing.py`: game logic and terminal menu.
-- `tests/test_number_guessing.py`: difficulty and input-flow tests.
+## فایل‌های مرتبط
+
+- `src/number_guessing.py`: منطق بازی و منوی ترمینال.
+- `tests/test_number_guessing.py`: آزمون‌های سطح دشواری و جریان دریافت ورودی.
