@@ -11,7 +11,7 @@ The programming exercises in this repository are implemented in Python, as reque
 | 3 | Snake Game | `src/snake_game.py` | [Guide](project-mar.md) | Ready |
 | 4 | Password Checker and Generator | `src/password_checker.py` | [Guide](project-password-checker.md) | Ready |
 | 5 | Number Guessing Game | `src/number_guessing.py` | [Guide](project-number-guessing.md) | Ready |
-| 6 | Parking Lot Management | `src/parking.py` | [Guide](project-parking.md) | Updated to use the specified tariff and license-plate/date-time input |
+| 6 | Parking Lot Management | `src/parking.py` | [Guide](project-parking.md) | Updated to use the specified tariff and vehicle/date-time input |
 
 ## Other Course Exercises
 
