@@ -19,7 +19,9 @@ def run() -> None:
     print(values)
     print(f"\nOriginal array length: {len(values)}")
     print(f"Moving-average array length: {len(averages)}")
-    print("\n=== Three-Value Moving Averages ===")
+    print("\n=== Moving-Average Array ===")
+    print(averages)
+    print("\n=== Three-Value Moving-Average Details ===")
     for index, average in enumerate(averages):
         group = values[index:index + 3]
         print(f"Window {index + 1:02d}: {group} -> average = {average:.2f}")
