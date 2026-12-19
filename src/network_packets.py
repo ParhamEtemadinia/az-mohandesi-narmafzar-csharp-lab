@@ -11,7 +11,7 @@ def list_interfaces() -> list[tuple[str, str, str]]:
         from scapy.all import get_if_addr, get_if_hwaddr, get_if_list
     except ImportError as exc:
         raise RuntimeError(
-            "Scapy is not installed. Run: python -m pip install -e ".[network]""
+            "Scapy is not installed. Run: python -m pip install -e '.[network]'"
         ) from exc
 
     interfaces = []
