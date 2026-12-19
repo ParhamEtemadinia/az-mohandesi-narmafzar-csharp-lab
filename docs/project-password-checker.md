@@ -1,24 +1,30 @@
-# Exercise 4 — Password Strength Checker
+# تمرین ۴ — بررسی قدرت رمز عبور
 
-## Goal
-Read a password, check all five assignment requirements, list any missing conditions, and suggest a randomly generated password that satisfies them.
+## هدف تمرین
 
-## Requirements
-- At least one lowercase English letter.
-- At least one uppercase English letter.
-- At least one digit.
-- At least one special character from `!@#$%`.
-- At least 8 characters.
+یک رمز عبور از کاربر دریافت کنید، هر پنج شرط تمرین را بررسی کنید، شرط‌های رعایت‌نشده را فهرست کنید و یک رمز عبور تصادفی پیشنهاد دهید که تمام شرایط را داشته باشد.
 
-## Run
-From the repository root:
+## الزامات
+
+- وجود حداقل یک حرف کوچک انگلیسی.
+- وجود حداقل یک حرف بزرگ انگلیسی.
+- وجود حداقل یک رقم.
+- وجود حداقل یک نویسهٔ ویژه از مجموعهٔ `!@#$%`.
+- داشتن حداقل ۸ نویسه.
+
+## اجرا
+
+دستور زیر را از ریشهٔ مخزن اجرا کنید:
 
 ```bash
 python src/password_checker.py
 ```
 
-## Files
-- `src/password_checker.py`: validation and password generation.
-- `tests/test_password_checker.py`: validation and generator tests.
+## فایل‌های مرتبط
 
-The generator uses Python's `secrets` module rather than the ordinary pseudo-random module. The suggested password is displayed only in the terminal; do not share it or reuse it across accounts.
+- `src/password_checker.py`: اعتبارسنجی رمز عبور و تولید رمز پیشنهادی.
+- `tests/test_password_checker.py`: آزمون‌های اعتبارسنجی و تولید رمز.
+
+## نکتهٔ امنیتی
+
+تولیدکنندهٔ رمز پیشنهادی از ماژول `secrets` در Python استفاده می‌کند، نه از مولد شبه‌تصادفی معمولی. رمز پیشنهادی فقط در ترمینال نمایش داده می‌شود؛ آن را با دیگران به اشتراک نگذارید و برای چند حساب کاربری از یک رمز مشترک استفاده نکنید.
