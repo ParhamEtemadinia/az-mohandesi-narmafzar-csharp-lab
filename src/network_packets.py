@@ -58,7 +58,7 @@ def describe_packet(packet) -> str:
     )
     return (
         f"Mabda: {source} | Maghsad: {destination} | "
-        f"Protocol: {protocol} | Port-ha: {ports} | Size: {len(packet)} byte"
+        f"Gharardad-e ertebati: {protocol} | Port-ha: {ports} | Andaze: {len(packet)} byte"
     )
 
 
