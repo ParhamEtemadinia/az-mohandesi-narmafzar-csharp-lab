@@ -1,30 +1,47 @@
-# Exercise 2 — Network Packet Metadata Viewer
+# تمرین ۲ — نمایش فرادادهٔ بسته‌های شبکه
 
-## Goal
-List local network interfaces, let the user select one, and display metadata for up to 100 captured packets.
+## هدف تمرین
 
-## Privacy and authorization
-Run this only on a device and network interface you own or are explicitly authorized to inspect. The program displays header metadata only (IP addresses, protocol, available TCP/UDP ports, and packet size). It does not print, save, or decode application payload contents.
+رابط‌های شبکهٔ محلی را فهرست کنید، امکان انتخاب یک رابط را در اختیار کاربر قرار دهید و فرادادهٔ حداکثر ۱۰۰ بستهٔ دریافت‌شده را نمایش دهید.
 
-## Install
-Python 3.11+ is required. Install the optional Scapy dependency:
+## حریم خصوصی و مجوز دسترسی
+
+این برنامه را فقط روی دستگاه و رابط شبکه‌ای اجرا کنید که مالک آن هستید یا برای بررسی آن مجوز صریح دارید.
+
+برنامه صرفاً فرادادهٔ سربرگ بسته‌ها را نمایش می‌دهد؛ از جمله:
+
+- نشانی‌های IP
+- نوع پروتکل
+- شمارهٔ درگاه‌های TCP/UDP، در صورت وجود
+- اندازهٔ بسته
+
+محتوای اصلی پیام‌ها یا Payload برنامه‌ها نمایش داده، ذخیره یا رمزگشایی نمی‌شود.
+
+## نصب پیش‌نیاز
+
+به Python 3.11 یا نسخه‌های جدیدتر نیاز دارید. وابستگی اختیاری Scapy را با دستور زیر نصب کنید:
 
 ```bash
 python -m pip install -e ".[network]"
 ```
 
-## Run
-Open a terminal with the packet-capture permissions required by your operating system, then run:
+## اجرا
+
+ترمینالی را باز کنید که مجوزهای لازم برای دریافت بسته‌ها در سیستم‌عامل را داشته باشد و دستور زیر را اجرا کنید:
 
 ```bash
 python src/network_packets.py
 ```
 
-Select an interface from the displayed list. The program stops after 100 packets or when the user presses Ctrl+C.
+از میان رابط‌های نمایش‌داده‌شده، یک رابط را انتخاب کنید. برنامه پس از دریافت ۱۰۰ بسته یا با فشردن کلید `Ctrl+C` متوقف می‌شود.
 
-## Files
-- `src/network_packets.py`: interface selection and metadata-only capture.
-- `tests/test_network_packets.py`: formatting test using a fake packet; it does not capture live traffic.
+## فایل‌های مرتبط
 
-## Notes
-Packet capture may require Administrator/root privileges or platform-specific capture permissions. If Scapy or its capture backend is unavailable, install the dependency and follow the operating system's packet-capture setup instructions. Never select an interface without authorization.
+- `src/network_packets.py`: انتخاب رابط شبکه و دریافت فرادادهٔ بسته‌ها.
+- `tests/test_network_packets.py`: آزمون قالب‌بندی با استفاده از یک بستهٔ ساختگی؛ این آزمون ترافیک زنده را دریافت نمی‌کند.
+
+## محدودیت‌ها و نکات اجرایی
+
+دریافت بسته‌ها ممکن است به مجوز Administrator/root یا تنظیمات اختصاصی سیستم‌عامل نیاز داشته باشد. اگر Scapy یا ابزار دریافت بسته در دسترس نبود، وابستگی را نصب و دستورالعمل راه‌اندازی متناسب با سیستم‌عامل را دنبال کنید.
+
+**هشدار:** هرگز رابط شبکه‌ای را که مجوز بررسی آن را ندارید انتخاب نکنید.
