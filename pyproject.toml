@@ -7,7 +7,7 @@ name = "smart-fire-system-lab"
 version = "0.1.0"
 description = "Educational Python simulation for a software engineering lab"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = []\n\n[project.optional-dependencies]\nnetwork = ["scapy>=2.5"]\ndev = ["pytest>=8.0", "ruff>=0.6", "scapy>=2.5"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0", "ruff>=0.6"]
