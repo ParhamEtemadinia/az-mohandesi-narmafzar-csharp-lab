@@ -1,36 +1,36 @@
-# 🧪 دفتر تمرین‌های عملی — Python
+# Practical Exercises — Python
 
-پیاده‌سازی‌های برنامه‌نویسی این مخزن طبق درخواست دانشجو با Python انجام می‌شوند. راهنمای استاد C#/.NET را معرفی کرده است؛ در صورت الزام ارزیابی، این تفاوت باید با استاد تطبیق داده شود.
+The programming exercises in this repository are implemented in Python, as requested by the student. The instructor's official guide specifies C#/.NET; if the assessment requires that toolchain, confirm the expected language with the instructor.
 
-## تمرین‌های اعلام‌شده
+## Announced Exercises
 
-| شماره | تمرین | فایل اجرا | مستندات | وضعیت |
+| No. | Exercise | Program | Documentation | Status |
 |---:|---|---|---|---|
-| ۱ | پردازش آرایه و میانگین متحرک سه‌تایی | `src/array_processing.py` | [راهنما](project-array-processing.md) | آماده |
-| ۲ | نمایش فرادادهٔ ۱۰۰ بستهٔ شبکه | `src/network_packets.py` | [راهنما](project-network-packets.md) | آماده؛ نیازمند Scapy و مجوز Capture |
-| ۳ | بازی مار | `src/snake_game.py` | [راهنما](project-mar.md) | آماده |
-| ۴ | بررسی و تولید رمز عبور | `src/password_checker.py` | [راهنما](project-password-checker.md) | آماده |
-| ۵ | بازی حدس اعداد | `src/number_guessing.py` | [راهنما](project-number-guessing.md) | آماده |
-| ۶ | مدیریت پارکینگ | `src/parking.py` | [راهنما](project-parking.md) | اصلاح‌شده مطابق تعرفه و ورودی پلاک/تاریخ‌وساعت |
+| 1 | Array Processing and Three-Element Moving Average | `src/array_processing.py` | [Guide](project-array-processing.md) | Ready |
+| 2 | Network Packet Metadata Viewer (100 Packets) | `src/network_packets.py` | [Guide](project-network-packets.md) | Ready; Scapy and capture permissions required |
+| 3 | Snake Game | `src/snake_game.py` | [Guide](project-mar.md) | Ready |
+| 4 | Password Checker and Generator | `src/password_checker.py` | [Guide](project-password-checker.md) | Ready |
+| 5 | Number Guessing Game | `src/number_guessing.py` | [Guide](project-number-guessing.md) | Ready |
+| 6 | Parking Lot Management | `src/parking.py` | [Guide](project-parking.md) | Updated to use the specified tariff and license-plate/date-time input |
 
-## تمرین‌های دیگر درس
+## Other Course Exercises
 
-| جلسه | تمرین | مسیر | وضعیت |
+| Session | Exercise | Location | Status |
 |---:|---|---|---|
-| ۱ | اجرای نمونه و آشنایی با ساختار | `main.py` | آماده |
-| ۲ | مدل دامنه، Enum و قرارداد مخزن | `src/fire_system/domain/` | آماده |
-| ۳ | نیازمندی و User Story | `docs/sessions/session-03.md` | مستند |
-| ۴ | Use Case و Sequence | `docs/sessions/session-04.md` | مستند |
-| ۵ | معماری لایه‌ای | `src/fire_system/` | آماده |
-| ۶ | Clean Code و SOLID | `src/fire_system/` | آماده |
-| ۷ | تحلیل ایستا و بازبینی | `pyproject.toml` | پیکربندی‌شده |
-| ۸ | تست واحد و TDD | `tests/` | آماده |
-| ۹ | JSON، logging و CI | `src/fire_system/infrastructure/` و `.github/workflows/` | آماده |
-| ۱۰ | مستندسازی و دفاع | `README.md` و `docs/` | آماده |
+| 1 | Run the sample and explore the project structure | `main.py` | Ready |
+| 2 | Domain model, Enum, and repository contract | `src/fire_system/domain/` | Ready |
+| 3 | Requirements and User Stories | `docs/sessions/session-03.md` | Documented |
+| 4 | Use Case and Sequence Diagrams | `docs/sessions/session-04.md` | Documented |
+| 5 | Layered Architecture | `src/fire_system/` | Ready |
+| 6 | Clean Code and SOLID | `src/fire_system/` | Ready |
+| 7 | Static Analysis and Code Review | `pyproject.toml` | Configured |
+| 8 | Unit Testing and TDD | `tests/` | Ready |
+| 9 | JSON, Logging, and CI | `src/fire_system/infrastructure/` and `.github/workflows/` | Ready |
+| 10 | Documentation and Presentation | `README.md` and `docs/` | Ready |
 
-## اجرای تمرین‌ها
+## Running the Exercises
 
-از ریشهٔ مخزن اجرا کنید:
+Run the following commands from the repository root:
 
 ```bash
 python src/array_processing.py
@@ -41,7 +41,7 @@ python src/number_guessing.py
 python src/parking.py
 ```
 
-برای نصب ابزارهای توسعه و اجرای تست‌ها:
+Install the development tools and run the test suite:
 
 ```bash
 python -m pip install -e ".[dev]"
@@ -49,6 +49,10 @@ pytest -q
 ruff check .
 ```
 
-برای تمرین شبکه، Scapy در مجموعهٔ وابستگی‌های توسعه قرار دارد. نصب مستقل آن نیز با `python -m pip install -e ".[network]"` امکان‌پذیر است.
+Scapy is included in the development dependencies for the network exercise. It can also be installed separately with:
 
-برای هر تمرین، هدف، فرض‌ها، فایل‌های پیاده‌سازی، فرمان اجرا، تست‌ها و محدودیت‌ها ثبت می‌شوند. خروجی فرضی به‌عنوان اجرای واقعی معرفی نمی‌شود.
+```bash
+python -m pip install -e ".[network]"
+```
+
+For each exercise, the documentation records its goal, assumptions, implementation files, run command, tests, and limitations. Illustrative output is not presented as an actual execution result.
