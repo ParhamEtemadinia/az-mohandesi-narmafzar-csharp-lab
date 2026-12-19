@@ -1,56 +1,65 @@
-# Exercise 6 — Parking Lot Management
+# تمرین ۶ — مدیریت پارکینگ
 
-## Goal
-Build a terminal application that registers vehicle entries and exits by license plate and calculates the parking fee.
+## هدف تمرین
 
-## Assignment tariff
-- Entry fee: **20,000 Toman**.
-- Each complete hour: **10,000 Toman**.
-- If the parking duration is **more than 8 hours** (strictly greater than 8 hours), apply a 20% discount to the full subtotal (entry fee plus complete-hour charges).
-- Incomplete hours are not charged. This implementation uses completed hours, consistent with the earlier exercise examples; confirm this interpretation with the instructor if needed.
+یک برنامهٔ ترمینالی طراحی کنید که ورود و خروج خودروها را بر اساس شمارهٔ پلاک ثبت کند و هزینهٔ پارکینگ را محاسبه کند.
 
-## Date and time input
-Both entry and exit use the 24-hour format:
+## تعرفهٔ تمرین
+
+- هزینهٔ ورودی: **۲۰٬۰۰۰ تومان**.
+- هزینهٔ هر ساعت کامل: **۱۰٬۰۰۰ تومان**.
+- اگر مدت توقف **بیشتر از ۸ ساعت** باشد (دقیقاً بیشتر از ۸ ساعت)، ۲۰٪ تخفیف روی کل مبلغ پایه (هزینهٔ ورودی به‌علاوهٔ هزینهٔ ساعت‌های کامل) اعمال می‌شود.
+- ساعت‌های ناقص محاسبه نمی‌شوند. این پیاده‌سازی از ساعت‌های کامل استفاده می‌کند که با مثال‌های تمرین قبلی سازگار است؛ در صورت ابهام، این برداشت را با استاد تطبیق دهید.
+
+## ورود تاریخ و ساعت
+
+زمان ورود و خروج با قالب ۲۴ ساعته وارد می‌شود:
 
 ```text
 YYYY-MM-DD HH:MM
 Example: 2026-12-19 14:30
 ```
 
-Using a full date and time supports overnight and multi-day parking without guessing which day the exit belongs to.
+استفاده از تاریخ و ساعت کامل، ثبت توقف‌های شبانه و چندروزه را ممکن می‌کند و از حدس‌زدن روز خروج جلوگیری می‌کند.
 
-## Menu
-1. Register vehicle entry — enter the license plate and entry date/time.
-2. Register vehicle exit — enter the license plate and exit date/time; the active record is closed and the bill is displayed.
-3. Show parked vehicles — list all active records.
-0. Exit.
+## منوی برنامه
 
-An active license plate cannot be registered twice. Plate matching is case-insensitive.
+1. **ثبت ورود خودرو:** وارد کردن شمارهٔ پلاک و تاریخ و ساعت ورود.
+2. **ثبت خروج خودرو:** وارد کردن شمارهٔ پلاک و تاریخ و ساعت خروج؛ رکورد فعال بسته می‌شود و صورتحساب نمایش داده می‌شود.
+3. **نمایش خودروهای پارک‌شده:** فهرست تمام رکوردهای فعال.
+0. **خروج از برنامه.**
 
-## Examples
-| Entry | Exit | Duration | Subtotal | Discount | Total |
+یک پلاک فعال را نمی‌توان دوباره ثبت کرد. مقایسهٔ پلاک‌ها نسبت به بزرگی و کوچکی حروف حساس نیست.
+
+## نمونه‌ها
+
+| ورود | خروج | مدت توقف | مبلغ پایه | تخفیف | مبلغ نهایی |
 |---|---|---:|---:|---:|---:|
-| 2026-12-19 12:00 | 2026-12-19 13:00 | 1 hour | 30,000 | 0 | 30,000 |
-| 2026-12-19 12:00 | 2026-12-19 14:00 | 2 hours | 40,000 | 0 | 40,000 |
-| 2026-12-19 08:00 | 2026-12-19 16:00 | 8 hours | 100,000 | 0 | 100,000 |
-| 2026-12-19 08:00 | 2026-12-19 16:01 | 8 hours + 1 minute | 100,000 | 20,000 | 80,000 |
+| 2026-12-19 12:00 | 2026-12-19 13:00 | ۱ ساعت | ۳۰٬۰۰۰ | ۰ | ۳۰٬۰۰۰ |
+| 2026-12-19 12:00 | 2026-12-19 14:00 | ۲ ساعت | ۴۰٬۰۰۰ | ۰ | ۴۰٬۰۰۰ |
+| 2026-12-19 08:00 | 2026-12-19 16:00 | ۸ ساعت | ۱۰۰٬۰۰۰ | ۰ | ۱۰۰٬۰۰۰ |
+| 2026-12-19 08:00 | 2026-12-19 16:01 | ۸ ساعت و ۱ دقیقه | ۱۰۰٬۰۰۰ | ۲۰٬۰۰۰ | ۸۰٬۰۰۰ |
 
-## Run
-From the repository root:
+## اجرا
+
+دستور زیر را از ریشهٔ مخزن اجرا کنید:
 
 ```bash
 python src/parking.py
 ```
 
-## Run tests
+## اجرای آزمون‌ها
+
 ```bash
 python -m pip install pytest
 python -m pytest -q tests/test_parking.py
 ```
 
-## Files
-- `src/parking.py`: terminal menu, vehicle records, date/time validation, and fee calculation.
-- `tests/test_parking.py`: tests for the tariff, strict discount threshold, date handling, and license-plate workflow.
+## فایل‌های مرتبط
 
-## Limitation
-Vehicle records are kept in memory only and are cleared when the program exits. Persistent storage is outside the scope of this exercise.
+- `src/parking.py`: منوی ترمینال، رکورد خودروها، اعتبارسنجی تاریخ و ساعت و محاسبهٔ هزینه.
+- `tests/test_parking.py`: آزمون تعرفه، مرز دقیق تخفیف، مدیریت تاریخ و جریان ثبت پلاک.
+
+## محدودیت
+
+اطلاعات خودروها فقط در حافظه نگهداری می‌شوند و با خروج برنامه پاک خواهند شد. ذخیره‌سازی دائمی خارج از محدودهٔ این تمرین است.
